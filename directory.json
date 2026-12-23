@@ -1,0 +1,90 @@
+[
+  {
+    "city": "Bonney Lake",
+    "slug": "bonney-lake",
+    "county": "Pierce County",
+    "firePortal": "https://www.cobl.us/government/community_development/permits",
+    "buildingPortal": "https://www.cobl.us/government/community_development/permits",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Tacoma",
+    "slug": "tacoma",
+    "county": "Pierce County",
+    "firePortal": "https://www.cityoftacoma.org/government/city_departments/fire/fire_prevention_bureau",
+    "buildingPortal": "https://www.cityoftacoma.org/government/city_departments/planning_and_development_services",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Puyallup",
+    "slug": "puyallup",
+    "county": "Pierce County",
+    "firePortal": "https://www.cityofpuyallup.org/249/Permits",
+    "buildingPortal": "https://www.cityofpuyallup.org/249/Permits",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Sumner",
+    "slug": "sumner",
+    "county": "Pierce County",
+    "firePortal": "https://sumnerwa.gov/community-development/",
+    "buildingPortal": "https://sumnerwa.gov/community-development/",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Lakewood",
+    "slug": "lakewood",
+    "county": "Pierce County",
+    "firePortal": "https://cityoflakewood.us/",
+    "buildingPortal": "https://cityoflakewood.us/",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Auburn",
+    "slug": "auburn",
+    "county": "King County",
+    "firePortal": "https://www.auburnwa.gov/city_hall/community_development",
+    "buildingPortal": "https://www.auburnwa.gov/city_hall/community_development",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Federal Way",
+    "slug": "federal-way",
+    "county": "King County",
+    "firePortal": "https://www.cityoffederalway.com/page/community-development",
+    "buildingPortal": "https://www.cityoffederalway.com/page/community-development",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Renton",
+    "slug": "renton",
+    "county": "King County",
+    "firePortal": "https://www.rentonwa.gov/",
+    "buildingPortal": "https://www.rentonwa.gov/",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Kent",
+    "slug": "kent",
+    "county": "King County",
+    "firePortal": "https://www.kentwa.gov/government/permits",
+    "buildingPortal": "https://www.kentwa.gov/government/permits",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Bellevue",
+    "slug": "bellevue",
+    "county": "King County",
+    "firePortal": "https://bellevuewa.gov/city-government/departments/fire/fire-prevention",
+    "buildingPortal": "https://bellevuewa.gov/city-government/departments/development-services",
+    "status": "not_reverified"
+  },
+  {
+    "city": "Sammamish",
+    "slug": "sammamish",
+    "county": "King County",
+    "firePortal": "https://www.sammamish.us/",
+    "buildingPortal": "https://www.sammamish.us/",
+    "status": "not_reverified"
+  }
+]
